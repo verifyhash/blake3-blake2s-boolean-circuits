@@ -1,0 +1,22 @@
+{
+  "title": "BLAKE3 & BLAKE2s Boolean Circuits: 10,173 ANDs (57,571 Gates) and Sub-300 AND-Depth (AD=285)",
+  "upload_type": "software",
+  "description": "<p>Eight verified straight-line Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates) implementing the BLAKE3 (7 rounds) and RFC 7693 BLAKE2s (10 rounds) compression functions: BLAKE3 down to 57,571 gates (10,173 ANDs) and pipelined (a+m) Sklansky AND-depth 285 (GD=680); BLAKE2s down to 82,747 gates (14,589 ANDs) and AD=405 (GD=968). No claim of proven global lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "BLAKE3",
+    "BLAKE2s",
+    "RFC 7693",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "ZKP"
+  ],
+  "version": "1.0.0"
+}

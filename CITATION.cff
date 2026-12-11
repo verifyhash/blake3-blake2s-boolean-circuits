@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these BLAKE3 and BLAKE2s Boolean circuits, please cite this release."
+title: "BLAKE3 & BLAKE2s Boolean Circuits: 10,173 ANDs (57,571 Gates) and Sub-300 AND-Depth (AD=285)"
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/blake3-blake2s-boolean-circuits"
